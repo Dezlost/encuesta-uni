@@ -1,0 +1,23 @@
+### 
+
+POST http://localhost:3000/encuesta HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "CI": "12634568789",
+  "afecta": "moderado",
+  "asistencia": "casi-siempre",
+  "carrera": "informatica",
+  "comentarios": "PUTO QUE LO LEA",
+  "desempeno": "bueno",
+  "dificultades": "Ninguna",
+  "horario": "rotativo",
+  "horas": "6-10",
+  "jornada": "si",
+  "materias": "4-6",
+  "modalidad": "remoto",
+  "nombre": "Frisvi",
+  "repetidas": "no-aplica",
+  "semestre": "9"
+}
